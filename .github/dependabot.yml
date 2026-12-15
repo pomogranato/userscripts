@@ -8,11 +8,14 @@ updates:
     schedule:
       interval: "weekly"
     commit-message:
-      prefix-development: "chore(deps-npm)"
+      prefix: "chore(deps-npm)"
     groups:
       npm-updates:
         patterns:
           - "*"
+        update-types:
+          - minor
+          - patch
 
   - package-ecosystem: "github-actions"
     directory: "/"
